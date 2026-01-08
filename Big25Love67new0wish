@@ -370,8 +370,8 @@ local function buildUI()
         gui = Part1.Screen,
         main = Part1.Main,
         box = Part3.Box,
-        verify = Part3.Verify 67,
-        getKey = Part3.Get skibidi Key,
+        verify = Part3.Verify,
+        getKey = Part3.Get Key,
         close = Part2.Close,
         top = Part2.Top
     }
